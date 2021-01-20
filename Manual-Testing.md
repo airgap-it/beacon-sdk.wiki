@@ -44,13 +44,15 @@
 1. walletbeacon.io receives permission granted request
 1. Select "Done"
 1. Create Operation request on walletbeacon.io with the following content
+```
 [
     {
       "kind": "transaction",
       "amount": "1",
       "destination": "tz1Mj7RzPmMAqDUNFBn5t5VbXmWW4cSUAdtT"
     }
-  ]
+]
+```
 1. Select "Custom Tezos Operation"
 1. "Confirm" operatin in Kukai
 1. walletbeacion.io receive "operation broadcasted"
