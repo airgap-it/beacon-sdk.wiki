@@ -67,5 +67,6 @@
 - WC2 issues and status update
 - WC2 timeline / expectation discussions
 - WC2 Error Message discussion
+- Discuss "Account Updated Event" status and expectations
 - Beacon Multi Node update
 
