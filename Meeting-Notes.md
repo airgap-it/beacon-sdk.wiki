@@ -56,6 +56,16 @@
 
 ### Action Points
 
-- [ ] Kukai team to open GitHub issues for feedback they find regarding the WC2 branch
+- [x] Kukai team to open GitHub issues for feedback they find regarding the WC2 branch
 - [ ] Kukai team to report performance impact of the `4.0.12` bugfix.
-- [ ] 2 issues from Kukai team for WC2 were reported
+- [x] 2 issues from Kukai team for WC2 were reported
+
+## 26. October 2023
+
+### Agenda
+
+- WC2 issues and status update
+- WC2 timeline / expectation discussions
+- WC2 Error Message discussion
+- Beacon Multi Node update
+
